@@ -1,0 +1,107 @@
+Welcome to the DL-Course wiki!
+### Mindmap links:
+
+[Deep Learning](https://xmind.app/m/iksuaQ/)
+
+[MXNet](https://www.xmind.net/m/uvVGmd)
+
+Activation functions animations:
+
+[[https://vitalflux.com/wp-content/uploads/2020/10/activation_functions.gif]]
+
+<img width="646" alt="image" src="https://user-images.githubusercontent.com/78783675/163865497-435a5255-46b6-4ea8-8b48-8979b0072475.png">
+
+### How the activation function helps in the learning process:
+
+<img width="796" alt="image" src="https://user-images.githubusercontent.com/78783675/163685042-ac710ece-e020-4bd4-a123-d4de7815e3aa.png">
+
+
+## A visual proof that neural nets can compute any function:
+[A visual proof that neural nets can compute any function](http://neuralnetworksanddeeplearning.com/chap4.html)
+
+
+### Neural Network Zoo
+[Neural Network Zoo](https://www.asimovinstitute.org/neural-network-zoo/)
+
+![image](https://user-images.githubusercontent.com/78783675/163695450-1429e266-272a-4dc7-9412-3ac00c32a71b.png)
+
+
+
+
+
+**Convolution:**
+
+
+
+The term **convolution** means applying some operation in one function by another function to fold it to a third function (f*g)
+For example for Convolutional NN (CNN):
+[Intuitively Understanding Convolutions for Deep Learning](https://towardsdatascience.com/intuitively-understanding-convolutions-for-deep-learning-1f6f42faee1)
+
+And here is another visual animation about CNN: [Convolutional Neural Networks (CNNs / ConvNets)](https://cs231n.github.io/convolutional-networks/)
+
+
+[Types of Convolution Kernels : Simplified](https://towardsdatascience.com/types-of-convolution-kernels-simplified-f040cb307c37)
+
+[Convolutional Neural Networks (CNNs / ConvNets)](https://cs231n.github.io/convolutional-networks/)
+
+
+It seems our brain has specialized cells to detect the vertical line and horizontal line, see figure 3 in the following link:
+[https://physoc.onlinelibrary.wiley.com/doi/pdf/10.1113/jphysiol.2009.170209](https://physoc.onlinelibrary.wiley.com/doi/pdf/10.1113/jphysiol.2009.170209)
+
+<img width="796" alt="image" src="https://user-images.githubusercontent.com/78783675/163694015-b0cc2273-3c89-4b2c-8908-b9dc07f5a156.png">
+
+[Loss Functions](https://alexisalulema.com/2017/12/07/loss-functions-part-1/)
+
+**Cost function, learning rate and GD:**
+
+A nice animation to show how cost function is related to **w** and **b** in linear regression is [here.](https://towardsdatascience.com/gradient-descent-animation-1-simple-linear-regression-e49315b24672)
+
+Another source to show how **step size** (**learning rate**) and the shape of cost functions are important in finding the minimum [here.](https://fa.bianp.net/teaching/2018/eecs227at/gradient_descent.html)
+
+Neural Network Right Here in Your [Browser](https://playground.tensorflow.org/#activation=tanh&batchSize=10&dataset=circle&regDataset=reg-plane&learningRate=1&regularizationRate=0&noise=0&networkShape=4,2&seed=0.37142&showTestData=false&discretize=false&percTrainData=50&x=true&y=true&xTimesY=false&xSquared=false&ySquared=false&cosX=false&sinX=false&cosY=false&sinY=false&collectStats=false&problem=classification&initZero=false&hideText=false). Change the value of **learning rate** to see how that changes the way the NN learns.
+
+**EFA vs. ENA:**
+
+<img width="953" alt="image" src="https://user-images.githubusercontent.com/78783675/163695951-6f643ab9-8187-43da-a1a8-688376883379.png">
+
+[AWS HPC Workshops](https://www.hpcworkshops.com/)
+
+**Comparing GPUs, AWS Inferentia and Amazon Elastic Inference (EI):**
+[AI accelerators](https://towardsdatascience.com/a-complete-guide-to-ai-accelerators-for-deep-learning-inference-gpus-aws-inferentia-and-amazon-7a5d6804ef1c)
+
+<img width="619" alt="image" src="https://user-images.githubusercontent.com/78783675/169709204-19bed8f9-e114-411b-bfd4-e75f118b58c9.png">
+
+
+
+**Synchronous and asynchronous training:**
+
+![image](https://user-images.githubusercontent.com/78783675/163700525-1a486852-67fa-4ae3-b67f-18551e47288e.png)
+
+
+
+
+**Intel BigDL Library:**
+
+`https://www.intel.com/content/www/us/en/developer/videos/introduction-to-bigdl-on-apache-spark-part2.html`
+
+`https://media.nips.cc/Conferences/2016/Slides/6203-Slides.pdf`
+
+
+**Using CNN and Fully Connected Network:**
+
+![image](https://user-images.githubusercontent.com/78783675/164949744-0d335e45-e603-453a-b993-a47d4ecb43bb.png)
+
+**Transfer Learning and Gluon Zoo:**
+
+![image](https://user-images.githubusercontent.com/78783675/164950042-cbdf2135-a083-4115-9cf0-3046aab4650e.png)
+
+Transfer Learning: 
+
+We usually start with an existing pre-trained network, then we remove the last activation function (usually softmax) and treat the final pool later as a feature extractor. Then we connect the FC laters to the head of network. Then the new FC later is fined tuned.
+
+
+![image](https://user-images.githubusercontent.com/78783675/170623741-397297eb-bfca-4742-b3cf-6f8fd848d59c.png)
+
+
+[Gluon Zoo](https://cv.gluon.ai/model_zoo/index.html)
+
